@@ -1,0 +1,21 @@
+# 打包产物与构建缓存（体积过大，不入库）
+dist/
+build/
+backup_models/
+
+# 大体积模型二进制（用 tools/download_model.py 获取）
+models/*.onnx
+
+# 压缩包
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 日志与临时文件
+*.log
+*.tmp
+st*.log
